@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:smart_task_manager/counter/counter.dart';
+import 'package:smart_task_manager/features/tasks/presentation/pages/create_task_page.dart';
 import 'package:smart_task_manager/l10n/l10n.dart';
 
 class App extends StatelessWidget {
@@ -16,7 +16,7 @@ class App extends StatelessWidget {
       ),
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
-      home: const CounterPage(),
+      home: const CreateTaskPage(),
     );
   }
 }
